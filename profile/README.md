@@ -6,7 +6,8 @@
 
 | Repository | What it is |
 |---|---|
-| [sich-firmware](https://github.com/sichmesh/sich-firmware) | Firmware for the SICH-S3 device and the radio protocol |
+| [sich-firmware](https://github.com/sichmesh/sich-firmware) | Firmware for SICH devices (SICH-S3, Heltec V4) and the radio protocol |
+| [sich-s3](https://github.com/sichmesh/sich-s3) | SICH-S3, the reference device: [interactive wiring diagram](https://sichmesh.github.io/sich-s3/), parts list |
 | [sich-mesh-android](https://github.com/sichmesh/sich-mesh-android) | SICH Mesh app for Android |
 | [web-flasher](https://github.com/sichmesh/web-flasher) | Install the firmware from the browser: [flasher.sichmesh.org](https://flasher.sichmesh.org) |
 | [sich-relay](https://github.com/sichmesh/sich-relay) | Relay for ORLYK, the anonymous chat over the internet |
@@ -14,4 +15,4 @@
 
 ---
 
-<sub>SICH™ is a trademark of BFU Electronics LTD. SICH software is released under open-source licenses, see each repository for details. No warranty is provided, use at your own risk.</sub>
+<sub>SICH™ is a trademark of BFU Electronics LTD. SICH software and hardware designs are released under open licenses, see each repository for details. No warranty is provided, use at your own risk.</sub>
